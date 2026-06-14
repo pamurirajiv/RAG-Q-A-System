@@ -1,0 +1,77 @@
+# .gitignore — ignore local secrets and sensitive data
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files and credentials
+.env
+.env.*
+.envrc
+credentials.json
+*.credentials
+secret*
+secrets*
+*secret*
+*token*
+*key*
+*.pem
+*.key
+*.crt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+pip-wheel-metadata/
+pip-selfcheck.json
+
+# Caches, logs, coverage
+.pytest_cache/
+.cache/
+.mypy_cache/
+*.log
+logs/
+htmlcov/
+.coverage
+
+# Notebooks
+.ipynb_checkpoints
+
+# Databases and local stores
+*.sqlite3
+*.sqlite
+*.db
+*.db-journal
+chroma_db/
+chroma.sqlite3
+.chromadb/
+.chroma/
+
+# Pickles, serialized data
+*.pkl
+*.pickle
+*.bin
+
+# Cloud/credentials
+.aws/
+.azure/
+.gcloud/
+.git-credentials
+
+# Misc
+local_settings.py
+instance/
+coverage.xml

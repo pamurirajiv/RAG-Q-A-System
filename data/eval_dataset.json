@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is quantum computing?",
+    "ground_truth": "Quantum computing is a model of computation that uses quantum bits (qubits) and principles of quantum mechanics to process information."
+  },
+  {
+    "question": "What is a qubit?",
+    "ground_truth": "A qubit is the fundamental unit of quantum information and can exist in a superposition of states unlike a classical bit."
+  },
+  {
+    "question": "How does a classical bit differ from a qubit?",
+    "ground_truth": "A classical bit can only be 0 or 1, whereas a qubit can exist in a superposition of both states simultaneously."
+  } 
+]
